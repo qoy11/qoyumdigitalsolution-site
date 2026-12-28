@@ -1,0 +1,29 @@
+# Qoyum Digital Solutions — Qoyum Sulaiman
+
+> Qoyum Sulaiman is an Automation Engineer & App Developer. He builds the automations and custom apps that run your business without you: workflow automations, API integrations, AI agents, and internal tools, engineered end-to-end.
+
+- Website: https://qoyumdigitalsolution.vercel.app
+- Email: adewalesulaiman094@gmail.com
+- Phone / WhatsApp: +234 704 205 2756 (https://wa.me/2347042052756)
+- Book a free 30-minute strategy call: https://calendly.com/adewalesulaiman094/30min
+- LinkedIn: https://www.linkedin.com/in/qoyum-sulaiman-16765a436
+- Upwork: https://www.upwork.com/freelancers/~01f144d427018bee41
+- Instagram: https://www.instagram.com/qoyum_solution
+- Medium: https://medium.com/@qoyumsulaiman
+- Location: Remote, worldwide. Clients in the United States, Canada, Australia and beyond.
+- Track record: 5.0 Upwork rating across 6 verified reviews, 30+ automations shipped, 10+ apps & integrations, replies within 24 hours. Pricing is custom-quoted per engagement.
+
+## Services
+
+- [Custom App Development](https://qoyumdigitalsolution.vercel.app/services/custom-app-development): Internal tools, dashboards, and lightweight SaaS apps in Next.js, Node.js, Supabase, Clerk, Postgres.
+- [Workflow & API Automation](https://qoyumdigitalsolution.vercel.app/services/workflow-api-automation): Make.com and n8n workflows, webhooks, REST API integrations, Zapier — zero manual touch.
+- [AI Agents & Integrations](https://qoyumdigitalsolution.vercel.app/services/ai-agents-integrations): OpenAI-powered agents that draft, summarise, enrich, and route, plus Looker Studio dashboards and Twilio.
+
+## Tools & stack
+
+GoHighLevel, Kartra, Kajabi, Skool, Make.com, n8n, ScoreApp, Twilio, Supabase, Clerk, Looker Studio, OpenAI, WooCommerce, Stripe, Mailchimp, Next.js, Node.js.
+
+## Pages
+
+- [Home](https://qoyumdigitalsolution.vercel.app/): services, live automation demo, portfolio, case studies, verified Upwork reviews.
+- [Contact](https://qoyumdigitalsolution.vercel.app/contact): book a call, WhatsApp, email, or send a project brief.

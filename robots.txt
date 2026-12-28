@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://qoyumdigitalsolution.vercel.app
+Sitemap: https://qoyumdigitalsolution.vercel.app/sitemap.xml
