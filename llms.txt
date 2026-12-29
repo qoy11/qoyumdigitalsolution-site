@@ -11,13 +11,17 @@
 - Instagram: https://www.instagram.com/qoyum_solution
 - Medium: https://medium.com/@qoyumsulaiman
 - Location: Remote, worldwide. Clients in the United States, Canada, Australia and beyond.
-- Track record: 5.0 Upwork rating across 6 verified reviews, 30+ automations shipped, 10+ apps & integrations, replies within 24 hours. Pricing is custom-quoted per engagement.
+- Track record: Top Rated on Upwork, 5.0 rating across 9 reviews, 100% Job Success, 30+ automations shipped, 10+ apps & integrations, replies within 24 hours. Pricing is custom-quoted per engagement.
 
 ## Services
 
 - [Custom App Development](https://qoyumdigitalsolution.vercel.app/services/custom-app-development): Internal tools, dashboards, and lightweight SaaS apps in Next.js, Node.js, Supabase, Clerk, Postgres.
 - [Workflow & API Automation](https://qoyumdigitalsolution.vercel.app/services/workflow-api-automation): Make.com and n8n workflows, webhooks, REST API integrations, Zapier — zero manual touch.
 - [AI Agents & Integrations](https://qoyumdigitalsolution.vercel.app/services/ai-agents-integrations): OpenAI-powered agents that draft, summarise, enrich, and route, plus Looker Studio dashboards and Twilio.
+
+- [Make.com Automation for Agencies](https://qoyumdigitalsolution.vercel.app/services/make-com-automation-agencies): Make.com client systems for agencies, coaches and service businesses — lead capture, GoHighLevel/Kartra routing, fulfilment, reporting.
+- [n8n Automation](https://qoyumdigitalsolution.vercel.app/services/n8n-automation): n8n cloud and self-hosted workflows, API integrations and AI steps, including Make.com/Zapier migration.
+- [AI Call Booking Agent](https://qoyumdigitalsolution.vercel.app/services/ai-call-booking-agent): AI inbound call agent that qualifies callers, calculates, and books appointments into your calendar (Make.com, Calendly, Twilio, GoHighLevel).
 
 ## Tools & stack
 

@@ -2,5 +2,29 @@ User-Agent: *
 Allow: /
 Disallow: /api/
 
+User-Agent: GPTBot
+Allow: /
+
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: ChatGPT-User
+Allow: /
+
+User-Agent: ClaudeBot
+Allow: /
+
+User-Agent: Claude-Web
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+User-Agent: Google-Extended
+Allow: /
+
+User-Agent: CCBot
+Allow: /
+
 Host: https://qoyumdigitalsolution.vercel.app
 Sitemap: https://qoyumdigitalsolution.vercel.app/sitemap.xml
